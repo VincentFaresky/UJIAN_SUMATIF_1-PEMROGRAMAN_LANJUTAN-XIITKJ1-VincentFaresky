@@ -7,7 +7,7 @@ Route::get('/', function () {
     return 'Welcome Student';
 });
 
-Route::name('student.')->prefix('student')->group(function(){
+Route::name('students.')->prefix('students')->group(function(){
     Route::get('/', [StudentController::class, 'index'])->name('index');
 
     Route::get('/{id}', [StudentController::class, 'show'])->name('show');
